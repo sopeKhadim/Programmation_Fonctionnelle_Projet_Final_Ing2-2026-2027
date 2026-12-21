@@ -1,0 +1,6 @@
+# Fichiers produits par Scala CLI et les éditeurs : à ne pas versionner
+.scala-build/
+.bsp/
+.metals/
+.vscode/
+.idea/
